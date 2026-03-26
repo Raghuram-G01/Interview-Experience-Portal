@@ -15,7 +15,10 @@ function App() {
   }, []);
 
   return (
-    <h1>{data}</h1>
+    // <h1>{data}</h1>
+     <div>
+      <h1>Hello Frontend Branch 🚀</h1>
+    </div>
   );
 }
 
