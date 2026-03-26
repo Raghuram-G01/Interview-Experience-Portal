@@ -1,0 +1,10 @@
+const express=require('express');
+const cors=require('cors');
+const app=  express();
+app.use(cors());
+app.get('/api/data',(req,res)=>{
+    res.json({
+        data:"Hello This is Raghuram from backend!"
+    });
+});
+app. listen(4000, () => console. log("Server is running at") )
